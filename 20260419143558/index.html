@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One·一站通 | 山东女子学院新生指南</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 顶部固定导航栏 -->
+    <header class="fixed-nav">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-icon">🌸</span>
+                <span class="logo-text">One·一站通</span>
+            </a>
+            <nav class="main-nav">
+                <a href="#home" class="nav-link active">首页</a>
+                <a href="#prep" class="nav-link">入学准备</a>
+                <a href="#study" class="nav-link">学习教务</a>
+                <a href="#life" class="nav-link">校园成长</a>
+                <a href="#about" class="nav-link">关于平台</a>
+            </nav>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- 移动端侧边导航 -->
+    <div class="mobile-nav" id="mobileNav">
+        <div class="mobile-nav-header">
+            <span class="logo-text">导航菜单</span>
+            <button class="close-btn" id="closeMobileNav">&times;</button>
+        </div>
+        <a href="#home" class="mobile-nav-link">首页</a>
+        <a href="#prep" class="mobile-nav-link">入学准备</a>
+        <a href="#study" class="mobile-nav-link">学习教务</a>
+        <a href="#life" class="mobile-nav-link">校园成长</a>
+        <a href="#about" class="mobile-nav-link">关于平台</a>
+    </div>
+
+    <!-- 主页横幅 -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">🌸 One·一站通</h1>
+            <p class="hero-subtitle">第一次遇见你，帮你解决所有校园疑问</p>
+            <p class="hero-desc">山东女子学院 · 新生必备信息平台</p>
+            <div class="hero-search">
+                <input type="text" id="globalSearch" placeholder="🔍 输入关键词快速搜索（快递地址、绩点、志愿时长...）">
+                <div class="search-results" id="searchResults"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 快速入口卡片 -->
+    <section class="quick-access">
+        <div class="container">
+            <div class="section-header">
+                <h2>🚀 新生必看快捷入口</h2>
+            </div>
+            <div class="quick-cards">
+                <a href="#prep-express" class="quick-card">
+                    <div class="quick-card-icon">📦</div>
+                    <h3>快递地址一键复制</h3>
+                    <p>寄行李到学校的正确姿势</p>
+                </a>
+                <a href="#prep-transport" class="quick-card">
+                    <div class="quick-card-icon">🚌</div>
+                    <h3>交通路线指南</h3>
+                    <p>从家到学校的各种方式</p>
+                </a>
+                <a href="#study-software" class="quick-card">
+                    <div class="quick-card-icon">💻</div>
+                    <h3>软件使用教程</h3>
+                    <p>喜鹊儿、学习通等必备软件</p>
+                </a>
+                <a href="#life-secondclass" class="quick-card">
+                    <div class="quick-card-icon">🌟</div>
+                    <h3>第二课堂指南</h3>
+                    <p>到梦空间积分全攻略</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 模块1：入学准备篇 -->
+    <section id="prep" class="module-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>📚 模块一：入学准备篇</h2>
+                <p class="section-desc">新生最关心的高频问题，收藏这一篇就够了</p>
+            </div>
+            <div class="module-tabs">
+                <button class="module-tab active" data-tab="transport">到校指引</button>
+                <button class="module-tab" data-tab="dorm">校园初印象</button>
+                <button class="module-tab" data-tab="around">周边生活</button>
+            </div>
+
+            <!-- 到校指引 -->
+            <div class="tab-content active" id="tab-transport">
+                <div class="faq-list">
+                    <!-- 交通路线 -->
+                    <div class="faq-item" data-keywords="交通 火车 高铁 到校 自驾">
+                        <h3 class="faq-q">🚄 从家到学校怎么走？交通方式大全</h3>
+                        <div class="faq-a">
+                            <p><strong>📍 学校地址：</strong>济南市长清大学科技园大学路2399号（长清校区）</p>
+                            
+                            <h4>一、火车/高铁</h4>
+                            <ul>
+                                <li><strong>济南站</strong>：出站后到经一路公交站，乘 <strong>K302路</strong> 或 <strong>K20路</strong>，直达山东女子学院</li>
+                                <li><strong>济南西站（高铁站）</strong>：出站后步行至济南地铁一号线，乘坐至 <strong>紫薇路口站</strong>，B2口出站，步行约500米</li>
+                                <li><strong>济南东站</strong>：建议先乘地铁至济南站，再转公交</li>
+                            </ul>
+                            
+                            <h4>二、大巴/长途汽车</h4>
+                            <ul>
+                                <li><strong>济南长途汽车总站</strong>：乘K302路公交直达</li>
+                                <li><strong>济南长途汽车东站</strong>：需转乘，建议打车或乘公交至市区换乘</li>
+                            </ul>
+                            
+                            <h4>三、自驾</h4>
+                            <ul>
+                                <li>导航至 <strong>济南市长清大学科技园大学路2399号</strong></li>
+                                <li>自驾新生报到车辆请从 <strong>南门</strong> 进入，按指引停放</li>
+                            </ul>
+                            
+                            <h4>四、地铁+公交组合</h4>
+                            <ul>
+                                <li>济南地铁一号线：<strong>紫薇路口站</strong> B2出口</li>
+                                <li>出站后步行路线：出站右拐→直行500米→过红绿灯路口→到达学校北门</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-keywords="快递地址 邮编 寄行李 菜鸟驿站">
+                        <h3 class="faq-q">📦 快递地址怎么填？收快递方便吗？</h3>
+                        <div class="faq-a">
+                            <div class="highlight-box">
+                                <h4>📌 官方快递地址</h4>
+                                <div class="copy-box">
+                                    <p class="copy-content" id="expressAddress">山东省济南市长清大学科技园大学路2399号山东女子学院长清校区</p>
+                                    <button class="copy-btn" onclick="copyText('expressAddress')">📋 一键复制</button>
+                                </div>
+                                <p><strong>📮 邮编：</strong><span class="highlight" id="zipCode">250300</span> <button class="copy-btn small" onclick="copyText('zipCode')">复制</button></p>
+                            </div>
+                            
+                            <h4>🏪 校内快递点</h4>
+                            <ul>
+                                <li>校园内设有 <strong>菜鸟驿站</strong>，取件非常方便</li>
+                                <li>新宿舍楼出门就是快递驿站，位置优越</li>
+                                <li>取件码会通过短信发送，请及时查看</li>
+                            </ul>
+                            
+                            <h4>📦 开学前寄行李建议</h4>
+                            <ul>
+                                <li>建议开学前1-2周寄出，留出缓冲时间</li>
+                                <li>重要物品（证件、电子设备）随身携带</li>
+                                <li>行李上注明姓名、班级、手机号</li>
+                                <li>易碎物品做好防护，建议保价</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-keywords="报到 流程 新生 注册">
+                        <h3 class="faq-q">📋 报到流程是怎样的？</h3>
+                        <div class="faq-a">
+                            <h4>报到当天流程</h4>
+                            <ol>
+                                <li><strong>校门口</strong>：凭录取通知书入校，领取校园地图</li>
+                                <li><strong>各学院报到处</strong>：提交档案、验证证件、领取宿舍钥匙</li>
+                                <li><strong>宿舍登记处</strong>：办理入住手续、缴纳住宿费</li>
+                                <li><strong>领取物资</strong>：到指定地点领取军训服装、生活用品等</li>
+                                <li><strong>校园一卡通办理</strong>：如有需要到指定地点办理</li>
+                            </ol>
+                            <p class="tips"><strong>💡 小贴士：</strong>建议提前准备好身份证、录取通知书、证件照等材料，可提前下载并注册好喜鹊儿APP，加快报到速度。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 校园初印象 -->
+            <div class="tab-content" id="tab-dorm">
+                <div class="faq-list">
+                    <div class="faq-item" data-keywords="宿舍 床位 空调 水电">
+                        <h3 class="faq-q">🏠 宿舍情况怎么样？有没有空调？</h3>
+                        <div class="faq-a">
+                            <h4>宿舍基本信息</h4>
+                            <ul>
+                                <li><strong>房型</strong>：主要为 <strong>6人间</strong>，上床下桌配置</li>
+                                <li><strong>新宿舍楼</strong>：有空调，设施新，独立卫生间</li>
+                                <li><strong>住宿费</strong>：每学年 <strong>600-1166元</strong> 不等，根据宿舍条件定价</li>
+                            </ul>
+                            
+                            <h4>🛏️ 床位安排</h4>
+                            <ul>
+                                <li>床位规格：一般0.9m×1.9m或2.0m</li>
+                                <li>宿舍用品可自带或到校购买</li>
+                                <li>床位分配一般按报道顺序或班级统一安排</li>
+                            </ul>
+                            
+                            <h4>⚡ 水电网情况</h4>
+                            <ul>
+                                <li><strong>电</strong>：宿舍实行限电管理，大功率电器（电热壶、热得快等）禁用</li>
+                                <li><strong>水</strong>：免费热水供应，直饮水机各楼层配备</li>
+                                <li><strong>网</strong>：校园网覆盖，可在宿舍办理网络</li>
+                            </ul>
+                            
+                            <div class="danger-box">
+                                <h4>🚫 违禁物品清单</h4>
+                                <ul>
+                                    <li>大功率电器：热得快、电热毯、电暖器、电饭锅等</li>
+                                    <li>明火物品：酒精炉、蜡烛等</li>
+                                    <li>管制刀具、危险品</li>
+                                </ul>
+                            </div>
+                            
+                            <h4>🛒 宿舍用品推荐清单</h4>
+                            <ul>
+                                <li>被褥（学校有统一采购点，也可在校购买）</li>
+                                <li>洗漱用品、衣架、收纳盒</li>
+                                <li>台灯（建议LED护眼款）</li>
+                                <li>小型医药箱（创可贴、感冒药、肠胃药等）</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-keywords="食堂 美食 餐厅 价格">
+                        <h3 class="faq-q">🍜 食堂怎么样？好吃不贵？</h3>
+                        <div class="faq-a">
+                            <h4>📍 食堂分布</h4>
+                            <ul>
+                                <li><strong>长清校区主食堂</strong>：位于校区中心地带，菜品丰富</li>
+                                <li><strong>食堂二楼</strong>：有小炒、面食、特色窗口等</li>
+                                <li>各宿舍区域附近也有小型餐饮服务点</li>
+                            </ul>
+                            
+                            <h4>💰 价格区间</h4>
+                            <ul>
+                                <li>早餐：3-8元（包子、粥、饼等）</li>
+                                <li>午餐/晚餐：8-15元（套餐、小炒、面食）</li>
+                                <li>特色窗口：价格略高，视具体菜品而定</li>
+                            </ul>
+                            
+                            <h4>⏰ 就餐高峰期</h4>
+                            <ul>
+                                <li><strong>早餐</strong>：7:00-8:30</li>
+                                <li><strong>午餐</strong>：11:30-12:30</li>
+                                <li><strong>晚餐</strong>：17:30-18:30</li>
+                                <li>建议错峰就餐，避免排队</li>
+                            </ul>
+                            
+                            <div class="tips-box">
+                                <h4>😋 隐藏好吃窗口推荐（学长学姐推荐）</h4>
+                                <ul>
+                                    <li>麻辣烫窗口 - 食材新鲜，汤底浓郁</li>
+                                    <li>黄焖鸡米饭 - 份量足，味道香</li>
+                                    <li>面食窗口 - 手擀面、刀削面一绝</li>
+                                    <li>特色小炒 - 性价比高，适合聚餐</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-keywords="校园地图 教学楼 图书馆 位置">
+                        <h3 class="faq-q">🗺️ 校园地图 - 关键地点在哪里？</h3>
+                        <div class="faq-a">
+                            <h4>🏛️ 主要建筑位置</h4>
+                            <ul>
+                                <li><strong>博学楼</strong>：教学楼，主教学楼群</li>
+                                <li><strong>图书馆</strong>：学习圣地，借阅、自习的好去处</li>
+                                <li><strong>行政楼</strong>：学校行政办公区域</li>
+                                <li><strong>实验楼</strong>：各类实验室机房</li>
+                                <li><strong>操场/体育场</strong>：体育课、运动会、锻炼场所</li>
+                                <li><strong>校医院</strong>：医疗服务、医保办理</li>
+                                <li><strong>超市</strong>：生活用品、学习用品购买</li>
+                            </ul>
+                            
+                            <h4>📍 重要地点进入指引</h4>
+                            <ul>
+                                <li><strong>教学楼</strong>：一般从正门进入，实验楼需刷卡进入</li>
+                                <li><strong>图书馆</strong>：需刷校园卡进入，自习室需预约</li>
+                                <li><strong>校医院</strong>：工作时间开放，紧急情况可去校外医院</li>
+                            </ul>
+                            
+                            <p class="tips"><strong>💡 小贴士：</strong>入学后会有学长学姐带逛校园，届时可以熟悉各建筑位置。建议下载校园地图APP或保存校园平面图。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 周边生活 -->
+            <div class="tab-content" id="tab-around">
+                <div class="faq-list">
+                    <div class="faq-item" data-keywords="外卖 美食 推荐 餐厅">
+                        <h3 class="faq-q">🍔 校外有什么好吃的？外卖推荐</h3>
+                        <div class="faq-a">
+                            <h4>📱 外卖平台</h4>
+                            <ul>
+                                <li>美团外卖、饿了么均支持学校周边配送</li>
+                                <li>大部分店铺配送至校门口自取</li>
+                                <li>可关注店铺优惠活动，节省开支</li>
+                            </ul>
+                            
+                            <div class="tips-box">
+                                <h4>😋 周边美食推荐（按区域分类）</h4>
+                                <ul>
+                                    <li><strong>北门附近</strong>：烧烤、火锅、麻辣烫</li>
+                                    <li><strong>商业街</strong>：奶茶店、炸鸡、小吃</li>
+                                    <li><strong>小区周边</strong>：家常菜、炒菜馆</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="danger-box">
+                                <h4>⚠️ 避雷提醒</h4>
+                                <ul>
+                                    <li>新店开业建议观察一段时间再下单</li>
+                                    <li>评分低于4.0的店铺慎点</li>
+                                    <li>注意查看店铺实景图片，避免图片与实物不符</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-keywords="超市 药店 打印店 理发">
+                        <h3 class="faq-q">🏪 周边实用店铺信息</h3>
+                        <div class="faq-a">
+                            <h4>🏥 药店</h4>
+                            <ul>
+                                <li>校内有校医院，基本药品齐全</li>
+                                <li>校门外有多家药店，步行可达</li>
+                                <li>夜间急用药可去长清区中心医院</li>
+                            </ul>
+                            
+                            <h4>🖨️ 打印店</h4>
+                            <ul>
+                                <li>校内图书馆、博学楼内一般有打印服务</li>
+                                <li>校门口商业街有多家打印店</li>
+                                <li>价格一般0.1-0.5元/张，批量有优惠</li>
+                            </ul>
+                            
+                            <h4>✂️ 理发店</h4>
+                            <ul>
+                                <li>校门口附近有理发店，步行5分钟</li>
+                                <li>建议提前在美团查看评价和价格</li>
+                                <li>新生报到期间可能有优惠活动</li>
+                            </ul>
+                            
+                            <h4>🛒 大型超市</h4>
+                            <ul>
+                                <li>校内有校园超市，生活用品齐全</li>
+                                <li>周边有大型商超，可周末前往采购</li>
+                                <li>建议准备好日用品后再到校，避免临时采购高价</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-keywords="地铁 公交 共享单车 交通">
+                        <h3 class="faq-q">🚌 校园周边交通怎么用？</h3>
+                        <div class="faq-a">
+                            <h4>🚇 地铁</h4>
+                            <ul>
+                                <li>济南地铁一号线经过学校附近</li>
+                                <li>最近站点：<strong>紫薇路口站</strong>（B2口出站）</li>
+                                <li>可直达济南西站、济南站等交通枢纽</li>
+                            </ul>
+                            
+                            <h4>🚌 公交</h4>
+                            <ul>
+                                <li>途径学校的公交线路：K302、K22、K24、K301等</li>
+                                <li>济长巴士1路、济长巴士2路、22路、25路等</li>
+                                <li>可使用济南公交卡或支付宝、微信乘车码</li>
+                            </ul>
+                            
+                            <h4>🚲 共享单车</h4>
+                            <ul>
+                                <li>美团单车、哈啰单车在校门口有停放点</li>
+                                <li>骑行范围：校内外均可</li>
+                                <li>价格：一般1-2元/小时，新用户有优惠</li>
+                            </ul>
+                            
+                            <p class="tips"><strong>💡 出行建议：</strong>下载"济南公交"APP或使用电子乘车码，出行更方便。校门口黑车较多，不建议乘坐，安全第一！</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 模块2：学习与教务篇 -->
+    <section id="study" class="module-section module-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2>📖 模块二：学习与教务篇</h2>
+                <p class="section-desc">解决上课、考试、成绩相关的所有疑问</p>
+            </div>
+            <div class="module-tabs">
+                <button class="module-tab active" data-tab="software">必备软件</button>
+                <button class="module-tab" data-tab="course">课程考试</button>
+                <button class="module-tab" data-tab="resource">学习资源</button>
+            </div>
+
+            <!-- 必备软件 -->
+            <div class="tab-content active" id="tab-software">
+                <div class="faq-list">
+                    <div class="faq-item" data-keywords="喜鹊儿 下载 注册 绑定 课表">
+                        <h3 class="faq-q">📱 喜鹊儿APP怎么用？</h3>
+                        <div class="faq-a">
+                            <h4>📥 下载与注册</h4>
+                            <ul>
+                                <li>手机应用商店搜索 "<strong>喜鹊儿</strong>" 或 "<strong>xiqueer</strong>"</li>
+                                <li>使用教务系统账号密码登录</li>
+                                <li>首次登录需绑定手机号</li>
+                            </ul>
+                            
+                            <h4>🔗 常用功能</h4>
+                            <ul>
+                                <li><strong>查课表</strong>：首页即可查看本周/下周课程</li>
+                                <li><strong>查成绩</strong>：点击"成绩"查看历史成绩</li>
+                                <li><strong>签到</strong>：到梦空间活动签到、二课考勤</li>
+                                <li><strong>考试安排</strong>：查看考场、时间、座位号</li>
+                                <li><strong>空教室查询</strong>：自习室空余情况</li>
+                            </ul>
+                            
+                            <div class="highlight-box">
+                                <h4>🔗 喜鹊儿下载地址</h4>
+                                <div class="copy-box">
+                                    <p class="copy-content">各大手机应用商店搜索"喜鹊儿"即可下载</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-keywords="学习通 超星 签到 作业">
+                        <h3 class="faq-q">📚 学习通怎么用？常见问题解答</h3>
+                        <div class="faq-a">
+                            <h4>📥 下载与登录</h4>
+                            <ul>
+                                <li>手机应用商店搜索 "<strong>学习通</strong>"</li>
+                                <li>点击"其他登录方式"，输入学校名称"山东女子学院"</li>
+                                <li>使用教务系统账号登录（学号/初始密码）</li>
+                            </ul>
+                            
+                            <h4>📖 常用功能</h4>
+                            <ul>
+                                <li><strong>课程学习</strong>：进入课程查看课件、视频、资料</li>
+                                <li><strong>签到</strong>：教师发起签到后点击进入完成签到</li>
+                                <li><strong>交作业</strong>：点击"作业"查看并提交</li>
+                                <li><strong>考试</strong>：在线考试功能（注意考试时间）</li>
+                                <li><strong>讨论</strong>：课程讨论区交流</li>
+                            </ul>
+                            
+                            <h4>⚠️ 常见问题解决</h4>
+                            <ul>
+                                <li><strong>登不上</strong>：确认账号密码，尝试重新安装，或联系教务处</li>
+                                <li><strong>签到失败</strong>：检查网络，刷新后重试，注意签到范围和时间限制</li>
+                                <li><strong>作业提交异常</strong>：确认文件格式大小，尝试换个时间段提交</li>
+                                <li><strong>视频无法播放</strong>：检查网络，建议使用WiFi，清理缓存</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-keywords="长江雨课堂 学习 教程">
+                        <h3 class="faq-q">💻 长江雨课堂怎么用？</h3>
+                        <div class="faq-a">
+                            <h4>📥 使用方式</h4>
+                            <ul>
+                                <li>微信小程序或下载APP "<strong>长江雨课堂</strong>"</li>
+                                <li>使用微信登录，点击"学生身份"绑定学校</li>
+                                <li>输入学校、学号信息完成绑定</li>
+                            </ul>
+                            
+                            <h4>📖 功能说明</h4>
+                            <ul>
+                                <li><strong>课前预习</strong>：老师发布的预习资料</li>
+                                <li><strong>课堂互动</strong>：弹幕、投票、随机点名</li>
+                                <li><strong>课后复习</strong>：回放课程、查看课件</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-keywords="教务系统 jwxt 密码">
+                        <h3 class="faq-q">🎓 教务系统怎么登录？</h3>
+                        <div class="faq-a">
+                            <div class="highlight-box">
+                                <h4>🔗 教务系统网址</h4>
+                                <div class="copy-box">
+                                    <p class="copy-content" id="jwxtUrl">https://jwxt.sdwu.edu.cn/sdnzjw/cas/login.action</p>
+                                    <button class="copy-btn" onclick="copyText('jwxtUrl')">📋 一键复制</button>
+                                </div>
+                            </div>
+                            
+                            <h4>🔑 账号密码</h4>
+                            <ul>
+                                <li><strong>用户名</strong>：学号</li>
+                                <li><strong>初始密码</strong>：身份证后六位或学校统一密码</li>
+                                <li>首次登录后请修改密码</li>
+                            </ul>
+                            
+                            <h4>📖 常用功能</h4>
+                            <ul>
+                                <li>查看课表、成绩</li>
+                                <li>网上选课</li>
+                                <li>等级考试报名</li>
+                                <li>四六级成绩查询</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 课程考试 -->
+            <div class="tab-content" id="tab-course">
+                <div class="faq-list">
+                    <div class="faq-item" data-keywords="选课 时间 规则 抢课">
+                        <h3 class="faq-q">📝 怎么选课？有什么规则？</h3>
+                        <div class="faq-a">
+                            <h4>🕐 选课时间</h4>
+                            <ul>
+                                <li>每学期开学前1-2周开放选课</li>
+                                <li>具体时间见教务处通知</li>
+                                <li>建议提前了解意向课程，避免错过</li>
+                            </ul>
+                            
+                            <h4>📋 选课规则</h4>
+                            <ul>
+                                <li><strong>必修课</strong>：系统自动置入，需关注是否有多个班级可选</li>
+                                <li><strong>选修课</strong>：在规定学分范围内自主选择</li>
+                                <li><strong>体育课</strong>：每个学期需选修一门</li>
+                                <li><strong>通识课</strong>：文理互补，需修满规定学分</li>
+                            </ul>
+                            
+                            <h4>💡 抢课技巧</h4>
+                            <ul>
+                                <li>提前登录系统，熟悉界面</li>
+                                <li>选课开始前5分钟做好准备</li>
+                                <li>热门课程名额有限，建议做好备选</li>
+                                <li>遇到问题及时联系教务员</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-keywords="成绩 计算 平时分 占比">
+                        <h3 class="faq-q">📊 成绩怎么算？平时分占比多少？</h3>
+                        <div class="faq-a">
+                            <h4>📈 成绩构成（各学院略有差异）</h4>
+                            <ul>
+                                <li><strong>平时成绩</strong>：占比20%-40%，包括出勤、课堂表现、作业</li>
+                                <li><strong>期中成绩</strong>：占比20%-30%</li>
+                                <li><strong>期末成绩</strong>：占比40%-60%</li>
+                            </ul>
+                            
+                            <h4>⚠️ 挂科了怎么办？</h4>
+                            <ul>
+                                <li>成绩不及格需要参加补考（一般在下学期初）</li>
+                                <li>补考仍不及格，需重修该课程</li>
+                                <li>补考成绩仅记为“及格”或“不及格”</li>
+                                <li>重修需缴纳一定费用</li>
+                            </ul>
+                            
+                            <h4>📐 绩点计算</h4>
+                            <ul>
+                                <li>成绩90-100分 → 绩点4.0-5.0</li>
+                                <li>成绩80-89分 → 绩点3.0-3.9</li>
+                                <li>成绩70-79分 → 绩点2.0-2.9</li>
+                                <li>成绩60-69分 → 绩点1.0-1.9</li>
+                                <li>60分以下 → 无绩点</li>
+                            </ul>
+                            
+                            <p class="tips"><strong>💡 建议：</strong>关注各学院具体的成绩计算方式，可咨询班主任或教务员。</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-keywords="学分 毕业 绩点 要求">
+                        <h3 class="faq-q">🎓 学分制说明 - 毕业需要多少学分？</h3>
+                        <div class="faq-a">
+                            <h4>📚 毕业学分要求</h4>
+                            <ul>
+                                <li>本科专业一般需修满 <strong>160-180学分</strong>（具体视专业而定）</li>
+                                <li>包括：通识课学分、专业课学分、实践学分、第二课堂学分等</li>
+                                <li>每学期有最低/最高学分限制，一般为15-25学分</li>
+                            </ul>
+                            
+                            <h4>📊 学位授予条件</h4>
+                            <ul>
+                                <li>修满培养方案规定的学分</li>
+                                <li>平均学分绩点达到 <strong>2.0</strong> 及以上</li>
+                                <li>毕业论文（设计）合格</li>
+                                <li>无违纪处分或已解除</li>
+                            </ul>
+                            
+                            <h4>🏆 奖学金评定</h4>
+                            <ul>
+                                <li><strong>一等学业奖学金</strong>：成绩排名前10%，金额较高</li>
+                                <li><strong>二等学业奖学金</strong>：成绩排名前25%</li>
+                                <li><strong>三等学业奖学金</strong>：成绩排名前40%</li>
+                                <li>还有各类单项奖学金、专项奖学金</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 学习资源 -->
+            <div class="tab-content" id="tab-resource">
+                <div class="faq-list">
+                    <div class="faq-item" data-keywords="图书馆 借阅 自习室 预约">
+                        <h3 class="faq-q">📚 图书馆怎么用？自习室怎么预约？</h3>
+                        <div class="faq-a">
+                            <h4>📖 借阅流程</h4>
+                            <ul>
+                                <li>凭校园一卡通入馆</li>
+                                <li>找到想借的书籍，在自助借还机办理借阅</li>
+                                <li>一般可借 <strong>10本</strong>，借期 <strong>30天</strong></li>
+                                <li>超期需缴纳滞纳金</li>
+                            </ul>
+                            
+                            <h4>🖥️ 自习室预约</h4>
+                            <ul>
+                                <li>图书馆自习室需预约使用</li>
+                                <li>通过喜鹊儿APP或图书馆系统预约</li>
+                                <li>预约后未到会被记入黑名单</li>
+                                <li>考试周座位紧张，建议提前预约</li>
+                            </ul>
+                            
+                            <h4>💻 电子资源</h4>
+                            <ul>
+                                <li>学校购买了多数据库资源</li>
+                                <li>可通过图书馆官网访问中国知网、万方等数据库</li>
+                                <li>下载文献一般免费</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-keywords="机房 实验室 开放时间">
+                        <h3 class="faq-q">💻 实验室、机房怎么用？</h3>
+                        <div class="faq-a">
+                            <h4>🕐 开放时间</h4>
+                            <ul>
+                                <li>周一至周五：8:00-21:00</li>
+                                <li>周末：部分开放，具体看通知</li>
+                                <li>节假日正常开放（考试周除外）</li>
+                            </ul>
+                            
+                            <h4>📋 使用规则</h4>
+                            <ul>
+                                <li>凭学生证或一卡通进入</li>
+                                <li>不允许自带软件安装</li>
+                                <li>保持安静，不影响他人</li>
+                                <li>实验课期间按课程安排使用</li>
+                                <li>如需使用特定软件，可向管理员申请</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 模块3：校园生活与成长篇 -->
+    <section id="life" class="module-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>🌟 模块三：校园生活与成长篇</h2>
+                <p class="section-desc">课外活动、志愿服务、毕业相关问题全解答</p>
+            </div>
+            <div class="module-tabs">
+                <button class="module-tab active" data-tab="secondclass">第二课堂</button>
+                <button class="module-tab" data-tab="volunteer">志愿服务</button>
+                <button class="module-tab" data-tab="activity">校园活动</button>
+                <button class="module-tab" data-tab="graduation">毕业升学</button>
+            </div>
+
+            <!-- 第二课堂 -->
+            <div class="tab-content active" id="tab-secondclass">
+                <div class="faq-list">
+                    <div class="faq-item" data-keywords="到梦空间 注册 认证 活动报名">
+                        <h3 class="faq-q">🌟 到梦空间怎么用？积分怎么获取？</h3>
+                        <div class="faq-a">
+                            <h4>📥 下载与注册</h4>
+                            <ul>
+                                <li>手机应用商店搜索 "<strong>到梦空间</strong>" 或 "<strong>Dream</strong>"</li>
+                                <li>使用手机号注册，完善个人信息</li>
+                                <li>完成学校认证（绑定学校、学号）</li>
+                            </ul>
+                            
+                            <h4>📋 活动报名流程</h4>
+                            <ol>
+                                <li>打开APP，查看"活动列表"</li>
+                                <li>选择感兴趣的活动，点击"立即报名"</li>
+                                <li>按时参加活动，完成签到签退</li>
+                                <li>活动结束后，负责人发放积分</li>
+                            </ol>
+                            
+                            <h4>⭐ 积分获取方式</h4>
+                            <ul>
+                                <li><strong>参加各类校园活动</strong>：每次可获1-5积分不等</li>
+                                <li><strong>志愿服务</strong>：按志愿时长核算</li>
+                                <li><strong>担任学生干部</strong>：每学期可获一定积分</li>
+                                <li><strong>获奖加分</strong>：各类比赛获奖可获额外积分</li>
+                            </ul>
+                            
+                            <div class="highlight-box">
+                                <h4>🎯 毕业积分要求</h4>
+                                <p><strong>到梦空间积分需达到 40 分以上</strong>才能毕业</p>
+                                <p>每10积分兑换1学分（不足10积分按舍尾计算）</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-keywords="第二课堂 积分 模块 要求">
+                        <h3 class="faq-q">📊 第二课堂积分各模块怎么算？</h3>
+                        <div class="faq-a">
+                            <h4>📋 积分模块划分</h4>
+                            <ul>
+                                <li><strong>思想引领类</strong>：思政讲座、主题教育、团日活动等</li>
+                                <li><strong>文体活动类</strong>：文艺演出、体育比赛、文化活动等</li>
+                                <li><strong>志愿实践类</strong>：志愿服务、社会实践、公益活动等</li>
+                                <li><strong>创新创业类</strong>：创业大赛、科研项目、专利申请等</li>
+                                <li><strong>技能特长类</strong>：技能培训、证书考取、特长展示等</li>
+                            </ul>
+                            
+                            <h4>⚠️ 积分注意事项</h4>
+                            <ul>
+                                <li>同一活动每人仅记一次积分</li>
+                                <li>弄虚作假获得积分者，经查实取消积分并扣1-5分</li>
+                                <li>积分每学期结算，毕业时统一审核</li>
+                            </ul>
+                            
+                            <p class="tips"><strong>💡 建议：</strong>提前规划学分获取，不要等到大四才着急凑积分！</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 志愿服务 -->
+            <div class="tab-content" id="tab-volunteer">
+                <div class="faq-list">
+                    <div class="faq-item" data-keywords="志愿时长 要求 志愿汇">
+                        <h3 class="faq-q">❤️ 志愿服务怎么做？毕业需要多少时长？</h3>
+                        <div class="faq-a">
+                            <h4>📋 志愿时长要求</h4>
+                            <ul>
+                                <li>一般要求每学期完成 <strong>20小时</strong> 及以上志愿时长</li>
+                                <li>毕业前总时长需达到规定要求</li>
+                                <li>团员同学需特别关注团组织的要求</li>
+                            </ul>
+                            
+                            <h4>📱 志愿时长记录</h4>
+                            <ul>
+                                <li>通过 "<strong>志愿汇</strong>" APP记录志愿服务时长</li>
+                                <li>参与学校或官方认证的志愿活动</li>
+                                <li>活动结束后，组织方会在平台上录入时长</li>
+                                <li>也可自己签到签退记录（需活动发布方确认）</li>
+                            </ul>
+                            
+                            <h4>🏃 常见志愿活动类型</h4>
+                            <ul>
+                                <li>校内：迎新志愿、图书馆志愿、校园环境维护等</li>
+                                <li>校外：社区服务、敬老院慰问、赛事志愿等</li>
+                                <li>大型活动：马拉松志愿、展会志愿等</li>
+                            </ul>
+                            
+                            <p class="tips"><strong>💡 建议：</strong>关注校团委、各学院发布的志愿活动通知，及早完成时长要求！</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-keywords="社会实践 实习 证明">
+                        <h3 class="faq-q">📝 社会实践与实习相关</h3>
+                        <div class="faq-a">
+                            <h4>🏫 社会实践</h4>
+                            <ul>
+                                <li>寒暑假需完成一定学时的社会实践</li>
+                                <li>可通过"到梦空间"报名参加社会实践团</li>
+                                <li>实践结束后需提交实践报告</li>
+                            </ul>
+                            
+                            <h4>💼 实习</h4>
+                            <ul>
+                                <li>大三大四会有专业实习安排</li>
+                                <li>需签订实习协议，注意人身安全</li>
+                                <li>实习证明需由实习单位盖章</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 校园活动 -->
+            <div class="tab-content" id="tab-activity">
+                <div class="faq-list">
+                    <div class="faq-item" data-keywords="社团 招新 学生会 加入">
+                        <h3 class="faq-q">🎭 学生会、社团怎么加入？有哪些类型？</h3>
+                        <div class="faq-a">
+                            <h4>📋 招新时间</h4>
+                            <ul>
+                                <li><strong>社团招新</strong>：每学年开学初（9-10月），称为"百团大战"</li>
+                                <li><strong>学生会招新</strong>：每学年开学后1-2周</li>
+                                <li>部分社团学期中也有补招</li>
+                            </ul>
+                            
+                            <h4>🏛️ 常见社团类型</h4>
+                            <ul>
+                                <li><strong>学术科技类</strong>：创新创业协会、计算机协会等</li>
+                                <li><strong>文化艺术类</strong>：舞蹈队、合唱团、书法协会、摄影协会等</li>
+                                <li><strong>体育运动类</strong>：篮球队、排球队、武术协会、瑜伽社等</li>
+                                <li><strong>志愿服务类</strong>：青年志愿者协会、红十字协会等</li>
+                                <li><strong>思想理论类</strong>：习近平新时代中国特色社会主义思想学习研究会等</li>
+                            </ul>
+                            
+                            <h4>👔 学生会组成</h4>
+                            <ul>
+                                <li>主席团：主席、副主席</li>
+                                <li>各部门：办公室、学习部、文艺部、体育部、宣传部等</li>
+                                <li>加入学生会是锻炼能力的好机会</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-keywords="班级活动 团日活动 校园活动">
+                        <h3 class="faq-q">🎉 班级活动、团日活动怎么参加？</h3>
+                        <div class="faq-a">
+                            <h4>📋 团日活动</h4>
+                            <ul>
+                                <li>每月至少一次主题团日活动</li>
+                                <li>由团支书组织策划</li>
+                                <li>通过到梦空间报名、签到可获得积分</li>
+                                <li>积极参与可获评"优秀团员"等荣誉</li>
+                            </ul>
+                            
+                            <h4>🎊 校园大型活动</h4>
+                            <ul>
+                                <li><strong>迎新晚会</strong>：每学年开学初，精彩纷呈</li>
+                                <li><strong>运动会</strong>：每年春季，身体素质展示</li>
+                                <li><strong>校园歌手大赛</strong>：展示才艺的平台</li>
+                                <li><strong>文化节/学术节</strong>：各类主题活动</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 毕业升学 -->
+            <div class="tab-content" id="tab-graduation">
+                <div class="faq-list">
+                    <div class="faq-item" data-keywords="毕业论文 毕业设计 流程">
+                        <h3 class="faq-q">📝 毕业论文/设计怎么做？</h3>
+                        <div class="faq-a">
+                            <h4>🕐 时间节点（参考）</h4>
+                            <ul>
+                                <li><strong>大三下学期</strong>：确定研究方向，查阅文献</li>
+                                <li><strong>大四上学期初</strong>：选择导师，完成开题报告</li>
+                                <li><strong>大四上学期末</strong>：完成中期检查</li>
+                                <li><strong>大四下学期</strong>：论文撰写、修改、定稿</li>
+                                <li><strong>答辩季（5-6月）</strong>：论文答辩</li>
+                            </ul>
+                            
+                            <h4>📋 一般流程</h4>
+                            <ol>
+                                <li>选择指导老师</li>
+                                <li>查阅文献，确定研究题目</li>
+                                <li>撰写开题报告，通过开题答辩</li>
+                                <li>开展研究/设计，定期汇报进度</li>
+                                <li>完成论文初稿，修改完善</li>
+                                <li>查重检测，提交定稿</li>
+                                <li>论文答辩</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-keywords="实习证明 就业推荐表 三方协议">
+                        <h3 class="faq-q">📋 实习证明与就业推荐表怎么填？</h3>
+                        <div class="faq-a">
+                            <h4>💼 实习证明</h4>
+                            <ul>
+                                <li>实习结束后向单位申请开具</li>
+                                <li>需包含：实习时间、岗位、工作内容、评价</li>
+                                <li>实习单位盖章有效</li>
+                                <li>注意实习协议的签订，维护自身权益</li>
+                            </ul>
+                            
+                            <h4>📄 就业推荐表</h4>
+                            <ul>
+                                <li>学校统一发放，每人一份</li>
+                                <li>填写个人信息、学习成绩、获奖情况等</li>
+                                <li>需经班主任、学院、学校就业指导中心审核盖章</li>
+                                <li>用于求职、考研调剂等</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-keywords="专升本 考研 升学 资源">
+                        <h3 class="faq-q">🎓 专升本/考研有什么校内资源？</h3>
+                        <div class="faq-a">
+                            <h4>📚 专升本</h4>
+                            <ul>
+                                <li>关注学校教务处发布的专升本招生通知</li>
+                                <li>图书馆有相关复习资料</li>
+                                <li>可咨询学长学姐获取经验</li>
+                            </ul>
+                            
+                            <h4>🎓 考研</h4>
+                            <ul>
+                                <li>学校图书馆提供自习室和资料</li>
+                                <li>部分学院有考研辅导课程</li>
+                                <li>辅导员会提供考研信息和指导</li>
+                                <li>可关注学校考研交流会等活动</li>
+                            </ul>
+                            
+                            <p class="tips"><strong>💡 建议：</strong>提前做好规划，了解清楚相关政策和时间节点，有问题及时咨询辅导员！</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 模块4：互动与反馈篇 -->
+    <section id="about" class="module-section module-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2>💬 模块四：互动与反馈篇</h2>
+                <p class="section-desc">平台使用指南与反馈渠道</p>
+            </div>
+            
+            <div class="about-section">
+                <div class="about-card">
+                    <h3>📖 平台使用指南</h3>
+                    <div class="about-content">
+                        <h4>🔍 如何快速找到需要的信息？</h4>
+                        <ol>
+                            <li><strong>快速入口</strong>：首页有快捷卡片，点击直接跳转</li>
+                            <li><strong>搜索功能</strong>：输入关键词，如"快递地址"、"绩点"、"志愿时长"等</li>
+                            <li><strong>导航菜单</strong>：顶部导航栏，点击切换大模块</li>
+                            <li><strong>子板块标签</strong>：各模块内有标签页，点击切换子内容</li>
+                        </ol>
+                        
+                        <h4>📋 内容阅读方式</h4>
+                        <ul>
+                            <li>点击问题标题（FAQ-Q）展开查看答案</li>
+                            <li>重要信息已用<strong>加粗</strong>标注</li>
+                            <li>可一键<strong>复制</strong>关键信息（地址、链接等）</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="about-card">
+                    <h3>📝 内容更新公告</h3>
+                    <div class="about-content">
+                        <div class="update-box">
+                            <p><strong>📅 最近更新：</strong>2026年4月</p>
+                            <ul>
+                                <li>平台正式上线</li>
+                                <li>完成入学准备、学习教务、校园成长三大模块</li>
+                                <li>收录新生最关心的高频问题</li>
+                            </ul>
+                        </div>
+                        
+                        <p class="tips"><strong>💡 提示：</strong>学校政策可能有调整，建议同时关注学校官网通知。如有疑问可咨询辅导员。</p>
+                    </div>
+                </div>
+
+                <div class="about-card">
+                    <h3>📮 留言与反馈</h3>
+                    <div class="about-content">
+                        <form class="feedback-form" id="feedbackForm">
+                            <div class="form-group">
+                                <label for="feedbackType">反馈类型</label>
+                                <select id="feedbackType">
+                                    <option value="suggest">功能建议</option>
+                                    <option value="error">内容纠错</option>
+                                    <option value="add">补充内容</option>
+                                    <option value="other">其他</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="feedbackContent">反馈内容</label>
+                                <textarea id="feedbackContent" placeholder="请输入您的反馈内容..."></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="feedbackContact">联系方式（选填）</label>
+                                <input type="text" id="feedbackContact" placeholder="微信号/邮箱">
+                            </div>
+                            <button type="submit" class="submit-btn">提交反馈</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 版权信息 -->
+            <div class="footer-info">
+                <p>🌸 <strong>One·一站通</strong> | 山东女子学院新生信息平台</p>
+                <p>本平台由学生志愿者团队维护，仅供参考，具体信息请以学校官方通知为准</p>
+                <p>© 2026 山东女子学院学生团队 | 让每一站，都遇见更好的你</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 返回顶部按钮 -->
+    <button class="back-to-top" id="backToTop" title="返回顶部">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
